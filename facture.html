@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Facture d'inscription</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo-site">
+
+        <h1>UNICONNECT RDC</h1>
+
+        <span>Plateforme d'inscription universitaire</span>
+
+    </div>
+
+    <nav>
+
+        <a href="index.html">Accueil</a>
+        <a href="universites.html">Universités</a>
+        <a href="inscription.html">Inscription</a>
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+</header>
+
+<section class="page-hero">
+
+    <div class="page-hero-content">
+
+        <h2>FACTURE D'INSCRIPTION</h2>
+
+        <p>
+            Cette facture confirme l'enregistrement de votre demande d'inscription universitaire.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="facture-container">
+
+    <div class="facture-card">
+
+        <div class="facture-header">
+
+            <h2>UniConnect RDC</h2>
+
+            <p id="numeroFacture"></p>
+
+        </div>
+
+        <hr>
+
+        <div class="facture-section">
+
+            <h3>Informations de l'étudiant</h3>
+
+            <p><strong>Nom :</strong> <span id="factNom"></span></p>
+
+            <p><strong>Postnom :</strong> <span id="factPostnom"></span></p>
+
+            <p><strong>Prénom :</strong> <span id="factPrenom"></span></p>
+
+        </div>
+
+        <div class="facture-section">
+
+            <h3>Informations académiques</h3>
+
+            <p><strong>Université :</strong> <span id="factUniversite"></span></p>
+
+            <p><strong>Filière :</strong> <span id="factFiliere"></span></p>
+
+            <p><strong>Numéro d'inscription :</strong> <span id="factNumero"></span></p>
+
+            <p><strong>Année académique :</strong> 2026 - 2027</p>
+
+        </div>
+
+        <div class="facture-section">
+
+            <h3>Informations financières</h3>
+
+            <p><strong>Montant :</strong> <span id="factMontant"></span></p>
+
+            <p><strong>Banque :</strong> <span id="factBanque"></span></p>
+
+            <p><strong>Numéro de compte :</strong> <span id="factCompte"></span></p>
+
+        </div>
+
+        <div class="facture-section">
+
+            <h3>Date d'émission</h3>
+
+            <p id="factDate"></p>
+
+        </div>
+
+        <div class="facture-footer">
+
+            <p>
+                Cette facture a été générée automatiquement par UniConnect RDC.
+            </p>
+
+        </div>
+
+        <div class="facture-actions">
+
+            <button onclick="window.print()">
+                IMPRIMER LA FACTURE
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

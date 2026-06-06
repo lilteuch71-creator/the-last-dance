@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inscription universitaire</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo-site">
+
+        <h1>UNICONNECT RDC</h1>
+
+        <span>Plateforme d'inscription universitaire</span>
+
+    </div>
+
+    <nav>
+
+        <a href="index.html">Accueil</a>
+        <a href="universites.html">Universités</a>
+        <a href="inscription.html">Inscription</a>
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+</header>
+
+<section class="page-hero">
+
+    <div class="page-hero-content">
+
+        <h2>FORMULAIRE D'INSCRIPTION</h2>
+
+        <p>
+            Complétez soigneusement les informations ci-dessous afin de finaliser votre inscription universitaire.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="form-container">
+
+<form id="inscriptionForm">
+
+<h2>Informations personnelles</h2>
+
+<div class="form-grid">
+
+<div>
+<label>Nom</label>
+<input type="text" id="nom" required>
+</div>
+
+<div>
+<label>Postnom</label>
+<input type="text" id="postnom" required>
+</div>
+
+<div>
+<label>Prénom</label>
+<input type="text" id="prenom" required>
+</div>
+
+<div>
+<label>Sexe</label>
+<select id="sexe" required>
+<option value="">Choisir</option>
+<option>Masculin</option>
+<option>Féminin</option>
+</select>
+</div>
+
+<div>
+<label>Date de naissance</label>
+<input type="date" id="dateNaissance" required>
+</div>
+
+<div>
+<label>Lieu de naissance</label>
+<input type="text" id="lieuNaissance" required>
+</div>
+
+<div>
+<label>Nationalité</label>
+<input type="text" id="nationalite" required>
+</div>
+
+<div>
+<label>État civil</label>
+<select id="etatCivil" required>
+<option value="">Choisir</option>
+<option>Célibataire</option>
+<option>Marié(e)</option>
+<option>Divorcé(e)</option>
+<option>Veuf(ve)</option>
+</select>
+</div>
+
+</div>
+
+<h2>Coordonnées</h2>
+
+<div class="form-grid">
+
+<div>
+<label>Téléphone principal</label>
+<input type="tel" id="telephone" required>
+</div>
+
+<div>
+<label>Téléphone secondaire</label>
+<input type="tel" id="telephone2">
+</div>
+
+<div>
+<label>Adresse email</label>
+<input type="email" id="email" required>
+</div>
+
+<div>
+<label>Pays de résidence</label>
+<input type="text" id="pays" required>
+</div>
+
+<div>
+<label>Ville</label>
+<input type="text" id="ville" required>
+</div>
+
+<div>
+<label>Province</label>
+<input type="text" id="province" required>
+</div>
+
+</div>
+
+<div>
+
+<label>Adresse complète</label>
+
+<textarea id="adresse" rows="4" required></textarea>
+
+</div>
+
+<h2>Parcours scolaire</h2>
+
+<div class="form-grid">
+
+<div>
+<label>École secondaire fréquentée</label>
+<input type="text" id="ecole" required>
+</div>
+
+<div>
+<label>Section au secondaire</label>
+<input type="text" id="section" required>
+</div>
+
+<div>
+<label>Année d'obtention du diplôme d'État</label>
+<input type="number" id="anneeDiplome" required>
+</div>
+
+<div>
+<label>Pourcentage obtenu au diplôme d'État</label>
+<input type="number" id="pourcentage" required>
+</div>
+
+</div>
+
+<h2>Personne à contacter en cas d'urgence</h2>
+
+<div class="form-grid">
+
+<div>
+<label>Nom du parent ou tuteur</label>
+<input type="text" id="parentNom" required>
+</div>
+
+<div>
+<label>Lien de parenté</label>
+<input type="text" id="parentLien" required>
+</div>
+
+<div>
+<label>Profession du parent ou tuteur</label>
+<input type="text" id="parentProfession">
+</div>
+
+<div>
+<label>Téléphone du parent ou tuteur</label>
+<input type="tel" id="parentTelephone" required>
+</div>
+
+</div>
+
+<h2>Informations académiques</h2>
+
+<div class="form-grid">
+
+<div>
+<label>Université</label>
+<input type="text" id="universite" readonly>
+</div>
+
+<div>
+<label>Filière</label>
+<select id="filiere" required>
+
+<option value="">Choisir une filière</option>
+
+<option>Informatique</option>
+
+<option>Droit</option>
+
+<option>Théologie</option>
+
+<option>Médecine</option>
+
+</select>
+</div>
+
+<div>
+<label>Année académique</label>
+<input type="text" value="2026 - 2027" readonly>
+</div>
+
+<div>
+<label>Numéro d'inscription</label>
+<input type="text" id="numeroInscription" readonly>
+</div>
+
+</div>
+
+<h2>Informations financières</h2>
+
+<div class="form-grid">
+
+<div>
+<label>Frais académiques</label>
+<input type="text" id="frais" readonly>
+</div>
+
+<div>
+<label>Banque</label>
+<input type="text" id="banque" readonly>
+</div>
+
+<div>
+<label>Numéro de compte</label>
+<input type="text" id="compte" readonly>
+</div>
+
+</div>
+
+<div class="declaration">
+
+<label>
+
+<input type="checkbox" id="confirmation" required>
+
+Je certifie que les informations fournies sont exactes.
+
+</label>
+
+</div>
+
+<div class="bouton-validation">
+
+<button type="submit">
+
+VALIDER MON INSCRIPTION
+
+</button>
+
+</div>
+
+</form>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

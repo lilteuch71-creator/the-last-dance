@@ -1,0 +1,713 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#0f1117;
+    color:#f5f5f5;
+    line-height:1.5;
+}
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(15,17,23,0.95);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid rgba(255,215,0,0.15);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:14px 8%;
+}
+
+.logo-site h1{
+    color:#FFD700;
+    font-size:1.6rem;
+}
+
+.logo-site span{
+    color:#cfcfcf;
+    font-size:0.82rem;
+}
+
+nav{
+    display:flex;
+    gap:22px;
+    flex-wrap:wrap;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#FFD700;
+}
+
+section{
+    padding:45px 8%;
+}
+
+/* HERO ACCUEIL */
+
+.hero{
+    position:relative;
+    height:78vh;
+    min-height:620px;
+    padding:0;
+    overflow:hidden;
+}
+
+.hero img{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center top;
+    filter:brightness(42%);
+}
+
+.hero-overlay{
+    position:absolute;
+    inset:0;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px 8%;
+}
+
+.hero-overlay h2{
+    font-size:3rem;
+    max-width:1100px;
+    margin-bottom:15px;
+}
+
+.hero-overlay p{
+    max-width:850px;
+    color:#dddddd;
+    margin-bottom:25px;
+}
+
+.page-hero{
+    padding:45px 20px;
+    text-align:center;
+    background:linear-gradient(135deg,#111827,#1f2937);
+}
+
+.page-hero-content{
+    max-width:900px;
+    margin:auto;
+}
+
+.page-hero h2{
+    font-size:2.3rem;
+    color:#FFD700;
+    margin-bottom:10px;
+}
+
+.page-hero p{
+    color:#d6d6d6;
+}
+
+.btn-principal,
+.btn-secondaire{
+    display:inline-block;
+    text-decoration:none;
+    font-weight:700;
+    transition:0.3s;
+}
+
+.btn-principal{
+    padding:13px 30px;
+    border-radius:10px;
+    background:#FFD700;
+    color:#111;
+}
+
+.btn-secondaire{
+    margin-top:12px;
+    padding:10px 22px;
+    border-radius:9px;
+    border:1px solid #FFD700;
+    color:#FFD700;
+}
+
+.btn-principal:hover,
+.bouton-validation button:hover{
+    transform:translateY(-3px);
+}
+
+.btn-secondaire:hover{
+    background:#FFD700;
+    color:#111;
+}
+
+.titre-section{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.titre-section h2,
+.mission h2,
+.contact-rapide h2{
+    color:#FFD700;
+    margin-bottom:10px;
+}
+
+.titre-section p,
+.mission p,
+.contact-rapide p{
+    color:#cccccc;
+}
+
+.grille-universites,
+.grille-avantages,
+.statistiques,
+.filiere-grid,
+.faq-grid,
+.contact-section{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:18px;
+}
+
+.universite-card,
+.avantage,
+.stat,
+.filiere-box,
+.contact-card,
+.faq-btn{
+    background:#181c26;
+    border-radius:14px;
+    border:1px solid rgba(255,215,0,0.12);
+    transition:0.3s;
+}
+
+.universite-card{
+    overflow:hidden;
+    text-align:center;
+}
+
+.universite-card:hover,
+.avantage:hover,
+.filiere-box:hover,
+.faq-btn:hover{
+    transform:translateY(-6px);
+}
+
+.universite-card > img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    object-position:center center;
+}
+
+.logo-universite{
+    margin-top:-38px;
+}
+
+.logo-universite img{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    background:white;
+    padding:7px;
+}
+
+.universite-card h3,
+.avantage h3,
+.filiere-box h3{
+    color:#FFD700;
+    margin:12px 0 8px;
+}
+
+.universite-card p{
+    padding:5px 16px 18px;
+    color:#d5d5d5;
+}
+
+.avantage,
+.stat,
+.filiere-box,
+.contact-card,
+.faq-btn{
+    padding:22px;
+    text-align:center;
+}
+
+.stat h3{
+    color:#FFD700;
+    font-size:2.2rem;
+}
+
+.mission,
+.contact-rapide{
+    text-align:center;
+    max-width:1000px;
+    margin:auto;
+}
+
+/* HERO UNIVERSITE */
+
+.universite-hero{
+    position:relative;
+    height:65vh;
+    padding:0;
+    overflow:hidden;
+}
+
+.universite-hero > img{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center center;
+    filter:brightness(35%);
+}
+
+.universite-overlay{
+    position:absolute;
+    inset:0;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px 8%;
+}
+
+.universite-overlay img{
+    position:static;
+    width:115px;
+    height:115px;
+    object-fit:contain;
+    background:white;
+    border-radius:50%;
+    padding:9px;
+    margin-bottom:15px;
+    filter:none;
+}
+
+.universite-overlay h2{
+    font-size:2.6rem;
+    color:white;
+    margin-bottom:10px;
+}
+
+.universite-overlay p{
+    max-width:800px;
+    color:#e5e5e5;
+}
+
+.universite-content{
+    max-width:1200px;
+    margin:auto;
+}
+
+.universite-content h2{
+    color:#FFD700;
+    margin-bottom:14px;
+}
+
+.universite-content p,
+.universite-content li{
+    color:#d8d8d8;
+}
+
+.universite-content ul{
+    padding-left:22px;
+}
+
+.universites-page{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.universite-detail{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    background:#181c26;
+    border-radius:16px;
+    overflow:hidden;
+}
+
+.universite-detail img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center center;
+}
+
+.universite-detail-content{
+    padding:25px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.logo-detail{
+    width:80px !important;
+    height:80px !important;
+    object-fit:contain !important;
+    background:white;
+    border-radius:50%;
+    padding:7px;
+    margin-bottom:15px;
+}
+
+.universite-detail-content h3{
+    color:#FFD700;
+    margin-bottom:10px;
+}
+
+.universite-call{
+    text-align:center;
+}
+
+.form-container{
+    max-width:1200px;
+    margin:auto;
+}
+
+#inscriptionForm{
+    background:#181c26;
+    padding:28px;
+    border-radius:18px;
+}
+
+#inscriptionForm h2{
+    color:#FFD700;
+    margin:18px 0 14px;
+}
+
+.form-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:14px;
+    margin-bottom:12px;
+}
+
+label{
+    display:block;
+    margin-bottom:5px;
+    font-weight:600;
+}
+
+input:not([type="checkbox"]),
+select,
+textarea{
+    width:100%;
+    padding:10px 12px;
+    border:none;
+    border-radius:8px;
+    background:#242938;
+    color:white;
+    outline:none;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    border:1px solid #FFD700;
+}
+
+.declaration{
+    margin-top:20px;
+}
+
+.declaration label{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.declaration input{
+    width:auto;
+}
+
+.bouton-validation{
+    text-align:center;
+    margin-top:22px;
+}
+
+.bouton-validation button,
+.facture-actions button,
+.contact-formulaire button{
+    background:#FFD700;
+    color:#111;
+    border:none;
+    padding:12px 28px;
+    border-radius:9px;
+    font-weight:700;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.facture-container{
+    max-width:900px;
+    margin:auto;
+}
+
+.facture-card{
+    background:white;
+    color:#111;
+    padding:30px;
+    border-radius:16px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.35);
+}
+
+.facture-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:12px;
+}
+
+.facture-section{
+    margin-top:18px;
+}
+
+.facture-section h3{
+    color:#b8860b;
+    margin-bottom:8px;
+}
+
+.facture-section p{
+    margin-bottom:5px;
+}
+
+.facture-footer{
+    margin-top:22px;
+    text-align:center;
+}
+
+.facture-actions{
+    margin-top:20px;
+    text-align:center;
+}
+
+.facture-actions button{
+    background:#111;
+    color:white;
+}
+
+.contact-formulaire{
+    max-width:850px;
+    margin:auto;
+}
+
+.contact-formulaire h2{
+    color:#FFD700;
+    text-align:center;
+    margin-bottom:18px;
+}
+
+.contact-formulaire form{
+    background:#181c26;
+    padding:25px;
+    border-radius:16px;
+}
+
+.contact-formulaire button{
+    width:100%;
+    margin-top:15px;
+}
+
+.faq-btn{
+    color:white;
+    text-decoration:none;
+}
+
+.faq-btn:hover{
+    background:#FFD700;
+    color:#111;
+}
+
+.localisation{
+    text-align:center;
+}
+
+footer{
+    text-align:center;
+    padding:25px 20px;
+    border-top:1px solid rgba(255,215,0,0.1);
+    background:#0b0d12;
+}
+
+footer p{
+    color:#c7c7c7;
+    margin:3px 0;
+}
+
+@media(max-width:900px){
+    header{
+        flex-direction:column;
+        gap:12px;
+        text-align:center;
+    }
+
+    .hero{
+        height:70vh;
+        min-height:540px;
+    }
+
+    .hero-overlay h2{
+        font-size:2rem;
+    }
+
+    .page-hero h2,
+    .universite-overlay h2{
+        font-size:1.9rem;
+    }
+
+    .universite-detail{
+        grid-template-columns:1fr;
+    }
+
+    .facture-header{
+        flex-direction:column;
+        gap:8px;
+        text-align:center;
+    }
+}
+
+@media(max-width:600px){
+    section{
+        padding:35px 5%;
+    }
+
+    .hero{
+        height:70vh;
+        min-height:500px;
+        padding:0;
+    }
+
+    .hero img{
+        object-position:center top;
+    }
+
+    .universite-hero > img{
+        object-position:center center;
+    }
+
+    .page-hero{
+        padding:35px 15px;
+    }
+
+    .hero-overlay h2{
+        font-size:1.6rem;
+    }
+
+    .hero-overlay p{
+        font-size:0.95rem;
+    }
+
+    .btn-principal,
+    .btn-secondaire{
+        width:100%;
+        text-align:center;
+    }
+
+    #inscriptionForm,
+    .facture-card,
+    .contact-formulaire form{
+        padding:20px;
+    }
+}
+/* =========================
+   PAGE CONFIRMATION
+========================= */
+
+.logo-site{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo-badge{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    background:#FFD700;
+    color:#111;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:1.2rem;
+    flex-shrink:0;
+}
+
+.confirmation-page{
+    min-height:calc(100vh - 95px);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:60px 8%;
+}
+
+.confirmation-card{
+    width:100%;
+    max-width:620px;
+    background:#181c26;
+    border:1px solid rgba(255,215,0,0.16);
+    border-radius:18px;
+    padding:42px 35px;
+    text-align:center;
+    box-shadow:0 18px 45px rgba(0,0,0,0.35);
+}
+
+.success-icon{
+    font-size:4rem;
+    color:#FFD700;
+    margin-bottom:18px;
+}
+
+.confirmation-card h2{
+    color:#FFD700;
+    font-size:2rem;
+    margin-bottom:14px;
+}
+
+.confirmation-card p{
+    color:#d8d8d8;
+    margin-bottom:14px;
+}
+
+.confirmation-card .btn-principal{
+    margin-top:12px;
+}
+
+@media(max-width:600px){
+    .confirmation-page{
+        min-height:calc(100vh - 130px);
+        padding:40px 5%;
+    }
+
+    .confirmation-card{
+        padding:30px 22px;
+    }
+
+    .success-icon{
+        font-size:3.2rem;
+    }
+
+    .confirmation-card h2{
+        font-size:1.6rem;
+    }
+}
